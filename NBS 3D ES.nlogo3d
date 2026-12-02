@@ -596,7 +596,7 @@ to assess-vegetation
 
    if sfi > 0 and soil_humidity > 0.20
        [set current_regeneration_rate ((organic_content / 20) * regeneration_rate +  regeneration_rate)]
-   let sfi_perf (sfi - ideal_sfi / ideal_sfi)
+   let sfi_perf ((sfi - ideal_sfi) / ideal_sfi)
 
    set vegetation flora + sfi_perf
 
